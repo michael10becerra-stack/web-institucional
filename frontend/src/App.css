@@ -1,0 +1,71 @@
+:root { --azul: #1e3a8a; --azul-claro: #3b82f6; --gris: #f3f4f6; }
+
+.estado { text-align: center; padding: 3rem 1rem; font-size: 1.1rem; }
+
+.navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: var(--azul); color: #fff;
+  display: flex; justify-content: space-between; align-items: center; padding: .8rem 1.5rem; }
+.logo { color: #fff; font-weight: 700; font-size: 1.1rem; }
+.menu { display: flex; gap: 1.5rem; }
+.menu a { color: #fff; padding: .3rem 0; border-bottom: 2px solid transparent; transition: .2s; }
+.menu a:hover { border-color: #fff; }
+.burger { display: none; background: none; border: none; color: #fff; font-size: 1.6rem; cursor: pointer; }
+
+.hero { min-height: 100vh; background-size: cover; background-position: center; display: flex;
+  align-items: center; justify-content: center; text-align: center; color: #fff; padding: 6rem 1.5rem 3rem; }
+.hero-contenido { max-width: 760px; }
+.hero h1 { font-size: 2.8rem; margin-bottom: .5rem; }
+.hero h2 { font-weight: 400; margin-bottom: 1rem; color: #bfdbfe; }
+.hero p { margin-bottom: 2rem; }
+.boton { display: inline-block; background: var(--azul-claro); color: #fff; padding: .8rem 1.6rem;
+  border-radius: 8px; font-weight: 600; transition: .2s; }
+.boton:hover { background: #2563eb; transform: translateY(-2px); }
+
+.seccion { padding: 5rem 1.5rem 4rem; max-width: 1200px; margin: 0 auto; scroll-margin-top: 60px; }
+.gris { max-width: none; background: var(--gris); }
+.gris > * { max-width: 1200px; margin-left: auto; margin-right: auto; }
+.titulo { text-align: center; font-size: 2rem; color: var(--azul); margin-bottom: 2rem; }
+.subtitulo { text-align: center; color: var(--azul); margin: 3rem 0 1.5rem; font-size: 1.5rem; }
+
+.grid { display: grid; gap: 1.5rem; }
+.dos { grid-template-columns: repeat(2, 1fr); }
+.tres { grid-template-columns: repeat(3, 1fr); }
+.cuatro { grid-template-columns: repeat(4, 1fr); }
+
+.tarjeta { background: #fff; padding: 1.8rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+.tarjeta h3 { color: var(--azul); margin-bottom: .6rem; }
+.centro { text-align: center; }
+
+.linea-tiempo { list-style: none; max-width: 700px; margin: 0 auto; border-left: 3px solid var(--azul-claro); padding-left: 1.5rem; }
+.linea-tiempo li { margin-bottom: 1.5rem; }
+.anio { background: var(--azul); color: #fff; padding: .15rem .7rem; border-radius: 20px; font-weight: 700; }
+
+.carrera { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: .25s; }
+.carrera:hover { transform: translateY(-6px); }
+.carrera img { width: 100%; height: 170px; object-fit: cover; }
+.carrera-info { padding: 1.2rem; }
+.carrera-info h3 { color: var(--azul); margin-bottom: .4rem; }
+.etiqueta { display: inline-block; background: #dbeafe; color: var(--azul); font-size: .8rem; padding: .1rem .6rem; border-radius: 20px; margin-bottom: .6rem; }
+
+.foto { position: relative; overflow: hidden; border-radius: 12px; cursor: pointer; }
+.foto img { width: 100%; height: 220px; object-fit: cover; transition: .3s; }
+.foto:hover img { transform: scale(1.08); }
+.foto figcaption { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(0,0,0,.55); color: #fff; padding: .5rem; text-align: center; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,.85); z-index: 100; display: flex;
+  flex-direction: column; align-items: center; justify-content: center; color: #fff; cursor: pointer; padding: 1rem; }
+.modal img { max-height: 80vh; border-radius: 8px; }
+
+.footer { background: var(--azul); color: #fff; text-align: center; padding: 1.5rem; }
+
+@media (max-width: 992px) {
+  .cuatro { grid-template-columns: repeat(2, 1fr); }
+  .tres { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .burger { display: block; }
+  .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--azul);
+    flex-direction: column; gap: 0; padding: 1rem 1.5rem; }
+  .menu.abierto { display: flex; }
+  .menu a { padding: .7rem 0; }
+  .hero h1 { font-size: 2rem; }
+  .dos, .tres, .cuatro { grid-template-columns: 1fr; }
+}
